@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+Currently a newbie exploring coding in general and Python in particular. 
+Interests include 90s-era video games, robotics and automation.
+Curious to see if I can make an app useful to my work in construction. 
+
 <!--
 **duncanawatt-oao/duncanawatt-oao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
